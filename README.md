@@ -1,10 +1,5 @@
 # ABOUT ME
-Hello! I am Augusto Sousa, a Full-Stack Developer with a practical focus on Data Engineering and Software Development. Proven track record in real-world projects utilizing Python, ETL pipelines, REST APIs, Google Cloud Platform (GCP/BigQuery), Docker containers, and the integration of Generative AI solutions (LLMs, LangChain).
-
-⚡ Note:
-
-Project: https://github.com/augdev1/business_intelligence_data
-
+Hi, I'm Augusto Sousa — a Full-Stack Developer building AI-powered applications and asynchronous backend architectures. Experienced with Python (FastAPI), React/TypeScript, PostgreSQL (pgvector), Redis, Docker, and LLM systems (RAG, LangGraph, Guardrails, and Evals). Currently deepening my skills in cloud infrastructure with AWS and GCP.
 📫 Contact:
 Email: augustosousa1798@gmail.com
 LinkedIn: https://www.linkedin.com/in/augusto-sousa-830719284/
