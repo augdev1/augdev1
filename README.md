@@ -1,5 +1,5 @@
 # ABOUT ME
-Hi, I'm Augusto Sousa — a Full-Stack Developer building AI-powered applications and asynchronous backend architectures. Experienced with Python (FastAPI), React/TypeScript, PostgreSQL (pgvector), Redis, Docker, and LLM systems (RAG, LangGraph, Guardrails, and Evals). Currently deepening my skills in cloud infrastructure with AWS and GCP.
+AI Engineer & Full-Stack Developer building production-ready AI systems and scalable web applications. I work with Python (FastAPI), JavaScript/TypeScript, React, PostgreSQL (pgvector), Redis, and Docker to architect asynchronous backends, Hybrid RAG pipelines, and multi-agent workflows (LangChain, LangGraph, Guardrails, and Evals). Currently deepening my skills in cloud architectures with AWS & GCP.
 📫 Contact:
 Email: augustosousa1798@gmail.com
 LinkedIn: https://www.linkedin.com/in/augusto-sousa-830719284/
